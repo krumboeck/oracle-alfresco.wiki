@@ -1,0 +1,8 @@
+=== Building the Alfresco Module Package ===
+ cd src
+ zip -r ../oracle-alfresco-community-4.2_d.amp *
+
+=== Install Alfresco Module ===
+Use the Alfresco Module Management Tool to install the AMP File.
+
+More details: https://wiki.alfresco.com/wiki/Module_Management_Tool
