@@ -1,0 +1,6 @@
+To use this with the [https://artifacts.alfresco.com/nexus/content/repositories/alfresco-docs/alfresco-lifecycle-aggregator/latest/index.html Alfresco Maven SDK 1.0] follow the below instructions:
+
+# Download the code from here
+# Copy the contents of <code>oracle-alfresco/src/config</code> to <code>(your parent Alfresco module)/alfresco/src/main/webapp/WEB-INF/classes/alfresco</code>
+
+This will package the Oracle items into the appropriate area after running a Maven build (i.e. your WAR file will be packaged appropriately).
