@@ -1,0 +1,24 @@
+=== Note ===
+Our tests has been done without data. Please run a test migration with a copy of your real data. Some of the old schemes contains small errors, which we were not able to fix at the current time. If you want a clean scheme, you need to fix it manually.
+
+=== System ===
+: Linux: Ubuntu Linux Server
+: Java: Oracle JDK 1.7
+: Alfresco version: 3.4_d
+: Alfresco Oracle version: 3.4_a (from Paul Web)
+: Oracle version: 10.2g
+
+=== Known Issues ===
+==== Unable to validate database schema ====
+ java.lang.RuntimeException: Unable to execute export.
+        at org.alfresco.util.schemacomp.ExportDb.execute(ExportDb.java:178)
+        at org.alfresco.repo.domain.schema.SchemaBootstrap.attemptValidateSchema(SchemaBootstrap.java:1865)
+        at org.alfresco.repo.domain.schema.SchemaBootstrap.validateSchema(SchemaBootstrap.java:1812)
+        at org.alfresco.repo.domain.schema.SchemaBootstrap.validateSchema(SchemaBootstrap.java:1799)
+ ...
+ Caused by: java.lang.NullPointerException
+        at org.alfresco.util.schemacomp.ExportDb.extractSchema(ExportDb.java:333)
+        at org.alfresco.util.schemacomp.ExportDb.execute(ExportDb.java:209)
+        at org.alfresco.util.schemacomp.ExportDb.execute(ExportDb.java:174)
+
+This message is shown, when the old schema has a table without primary key. Normally this issue will be fixed automatically.
