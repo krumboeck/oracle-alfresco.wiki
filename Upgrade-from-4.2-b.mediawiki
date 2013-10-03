@@ -4,8 +4,8 @@ Our tests has been done without data. Please run a test migration with a copy of
 === System ===
 : Linux: Ubuntu Linux Server
 : Java: Oracle JDK 1.7
-: Alfresco version: 4.0_d
-: Alfresco Oracle version: 4.0_b (from Paul Web)
+: Alfresco version: 4.2_b
+: Alfresco Oracle version: 4.2_b
 : Oracle version: 10.2g
 
 === Cleanup database schema after upgrade ===
