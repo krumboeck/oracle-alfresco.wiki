@@ -44,7 +44,8 @@ Create the file '''shared/classes/alfresco/extension/alf19924-context.xml''' wit
  </beans>
 
 === Cleanup database schema after upgrade ===
-* Recreate IDX_AVM_VR_UQ and drop unnamed constraint:
+==== Recreate IDX_AVM_VR_UQ and drop unnamed constraint ====
+Find constraint:
  select index_name
  from user_ind_columns
  where table_name = 'AVM_VERSION_ROOTS'
