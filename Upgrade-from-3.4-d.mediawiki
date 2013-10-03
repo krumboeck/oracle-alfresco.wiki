@@ -44,8 +44,19 @@ Create the file '''shared/classes/alfresco/extension/alf19924-context.xml''' wit
  </beans>
 
 === Cleanup Oracle Schema after upgrade ===
-* Drop the sequence ALF_ATTRIBUTES_SEQ (if exist)
-* Drop the table ALF_ATTRIBUTES (if exist)
-* Drop the table ALF_GLOBAL_ATTRIBUTES (if exist)
-* Drop the table ALF_LIST_ATTRIBUTE_ENTRIES (if exist)
-* Drop the table ALF_MAP_ATTRIBUTE_ENTRIES (if exist)
+* Recreate IDX_AVM_VR_UQ and drop unnamed constraint:
+ select index_name
+ from user_ind_columns
+ where table_name = 'AVM_VERSION_ROOTS'
+ and column_name = 'VERSION_ID'
+ and index_name like 'SYS%';
+The result is the name of the constraint we want to drop:
+ INDEX_NAME
+ ------------------------------
+ SYS_C0067296
+Now drop the constraint and recreate IDX_AVM_VR_UQ:
+ alter table avm_version_roots drop constraint idx_avm_vr_uq;
+ alter table avm_version_roots drop constraint SYS_C0067296;
+ alter table avm_version_roots
+    add constraint idx_avm_vr_uq
+    unique (avm_store_id, version_id);
