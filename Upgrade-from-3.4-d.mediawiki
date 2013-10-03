@@ -43,7 +43,7 @@ Create the file '''shared/classes/alfresco/extension/alf19924-context.xml''' wit
     <bean id="configurationChecker" class="java.util.ArrayList" />
  </beans>
 
-=== Cleanup Oracle Schema after upgrade ===
+=== Cleanup database schema after upgrade ===
 * Recreate IDX_AVM_VR_UQ and drop unnamed constraint:
  select index_name
  from user_ind_columns
