@@ -68,3 +68,6 @@ Now drop the constraint and recreate IDX_AVM_VR_UQ:
  alter table avm_version_roots
     add constraint idx_avm_vr_uq
     unique (avm_store_id, version_id);
+
+==== Fix type of column ID_ in table ACT_HI_DETAIL ====
+ alter table ACT_HI_DETAIL modify (ID_ NVARCHAR2(64));
