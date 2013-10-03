@@ -12,4 +12,5 @@
 Other paths may work, but not known.
 
 === Upgrade Description ===
-* [[Upgrade_from_3.4_d|Upgrade from 3.4_d]]
+* [[Upgrade from 3.4 d|Upgrade from 3.4_d]]
+* [[Upgrade from 4.0 b|Upgrade from 4.0_b]]
