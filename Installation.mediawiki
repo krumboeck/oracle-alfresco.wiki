@@ -6,3 +6,6 @@
 Use the Alfresco Module Management Tool to install the AMP File.
 
 More details: https://wiki.alfresco.com/wiki/Module_Management_Tool
+
+=== Notes ===
+For Oracle RAC please use a release newer than 4.2.f or trunk version.
